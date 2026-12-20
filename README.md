@@ -1,6 +1,6 @@
 # k-column-frame
 
-K0723 · 数据框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0723 · 数据框 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 列式数据框列投影器，校验请求列号范围与无重复性，返回投影列数与总字节宽度，拒绝越界或重复列选择。
 
@@ -11,7 +11,7 @@ K0723 · 数据框 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import column_frame;`：
 
 ```sh
-k add kense-labs/k-column-frame --version "^0.1.0"
+k add kense-labs/k-column-frame --version "^0.1.1"
 k lock
 k audit
 ```
