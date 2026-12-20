@@ -1,0 +1,8 @@
+{
+  "scope": "列式数据框列投影器，校验请求列号范围与无重复性，返回投影列数与总字节宽度，拒绝越界或重复列选择。",
+  "domain": "数据框列数 1..4 与投影请求列号组合共 48 组列投影校验。",
+  "mutant": [
+    "        if seen[c] { return Projection { ok: false, rc: 2, selected: 0, width_bytes: 0 }; }",
+    "        if seen[c] { continue; }"
+  ]
+}
