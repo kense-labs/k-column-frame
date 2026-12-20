@@ -1,4 +1,4 @@
-namespace core;
+namespace column_frame_core;
 
 import std;
 

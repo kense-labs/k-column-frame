@@ -1,7 +1,7 @@
 namespace column_frame;
 
 import std;
-import .internal.core;
+import .internal.column_frame_core;
 
 struct DataFrame {
     ncols:  i64    = 0,
@@ -35,7 +35,7 @@ fn select_columns(df: DataFrame&, cols: const i64[:], k: i64) -> Projection {
         }
         if seen[c] { return Projection { ok: false, rc: 2, selected: 0, width_bytes: 0 }; }
         seen[c] = true;
-        width += core::col_width(df.dtypes[c]);
+        width += column_frame_core::col_width(df.dtypes[c]);
     }
     return Projection { ok: true, rc: 0, selected: k, width_bytes: width };
 }
