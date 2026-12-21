@@ -34,8 +34,8 @@ fn select_columns(df: DataFrame&, cols: const i64[:], k: i64) -> Projection {
             return Projection { ok: false, rc: 1, selected: 0, width_bytes: 0 };
         }
         if seen[c] { return Projection { ok: false, rc: 2, selected: 0, width_bytes: 0 }; }
-        seen[c] = true;
-        width += column_frame_core::col_width(df.dtypes[c]);
+        seen[(c) & 7] = true;
+        width += column_frame_core::col_width(df.dtypes[(c) & 7]);
     }
     return Projection { ok: true, rc: 0, selected: k, width_bytes: width };
 }
